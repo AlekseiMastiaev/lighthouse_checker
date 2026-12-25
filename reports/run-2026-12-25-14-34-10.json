@@ -1,0 +1,66 @@
+{
+  "stamp": "2026-12-25-14-34-10",
+  "device": "mobile",
+  "results": {
+    "www_actitime_com_2a5790a": {
+      "url": "https://www.actitime.com/",
+      "metrics": {
+        "FCP": 3330.7609999999995,
+        "LCP": 6524.297499999999,
+        "CLS": 0.005051700592041016,
+        "TBT": 1255,
+        "Perf": 46
+      }
+    },
+    "www_actitime_com_pricing_c76d315": {
+      "url": "https://www.actitime.com/pricing/",
+      "metrics": {
+        "FCP": 1299.8575,
+        "LCP": 6989.9975,
+        "CLS": 0.0166714833577474,
+        "TBT": 1116,
+        "Perf": 52
+      }
+    },
+    "www_actitime_com_software_collections_hubstaff_review_7c078a8": {
+      "url": "https://www.actitime.com/software-collections/hubstaff-review",
+      "metrics": {
+        "FCP": 1302.787,
+        "LCP": 4603.8735,
+        "CLS": 0.00212646484375,
+        "TBT": 982.5,
+        "Perf": 59
+      }
+    },
+    "www_actiplans_com_f5fc63a": {
+      "url": "https://www.actiplans.com/",
+      "metrics": {
+        "FCP": 1185.8220000000001,
+        "LCP": 3122.072,
+        "CLS": 0.01108917236328125,
+        "TBT": 338,
+        "Perf": 85
+      }
+    },
+    "www_actiplans_com_pricing_5f9f7ef": {
+      "url": "https://www.actiplans.com/pricing/",
+      "metrics": {
+        "FCP": 1095.9995,
+        "LCP": 3172.2925000000005,
+        "CLS": 0.007569712744818794,
+        "TBT": 343.00000000000045,
+        "Perf": 85
+      }
+    },
+    "www_actiplans_com_blog_how_to_manage_medical_absences_in_remote_teams_2f4339d": {
+      "url": "https://www.actiplans.com/blog/how-to-manage-medical-absences-in-remote-teams",
+      "metrics": {
+        "FCP": 1168.811,
+        "LCP": 4699.744,
+        "CLS": 0.9996826171875001,
+        "TBT": 330.5,
+        "Perf": 51
+      }
+    }
+  }
+}
