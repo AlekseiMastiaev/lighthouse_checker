@@ -1,65 +1,65 @@
 {
-  "stamp": "2026-12-26-13-56-54",
+  "stamp": "2026-12-27-14-10-36",
   "device": "desktop",
   "results": {
     "www_actitime_com_2a5790a": {
       "url": "https://www.actitime.com/",
       "metrics": {
-        "FCP": 780.6249999999999,
-        "LCP": 1574.4000000000003,
-        "CLS": 0.001222162036804804,
-        "TBT": 216.49999999999977,
-        "Perf": 86
+        "FCP": 731.343,
+        "LCP": 1448.6724999999994,
+        "CLS": 0.0004575719328412155,
+        "TBT": 61.49999999999977,
+        "Perf": 94
       }
     },
     "www_actitime_com_pricing_c76d315": {
       "url": "https://www.actitime.com/pricing/",
       "metrics": {
-        "FCP": 723.6210000000001,
-        "LCP": 1336.093,
+        "FCP": 677.354,
+        "LCP": 1287.7370000000003,
         "CLS": 0.0008474052099851771,
-        "TBT": 105,
-        "Perf": 94
+        "TBT": 10,
+        "Perf": 96
       }
     },
     "www_actitime_com_software_collections_hubstaff_review_7c078a8": {
       "url": "https://www.actitime.com/software-collections/hubstaff-review",
       "metrics": {
-        "FCP": 557.934,
-        "LCP": 1237.4905000000003,
+        "FCP": 481.0065,
+        "LCP": 1132.9915000000003,
         "CLS": 0.00005851919163670597,
-        "TBT": 71.5,
-        "Perf": 96
+        "TBT": 6,
+        "Perf": 97
       }
     },
     "www_actiplans_com_f5fc63a": {
       "url": "https://www.actiplans.com/",
       "metrics": {
-        "FCP": 476.3030000000001,
-        "LCP": 984.4135000000001,
+        "FCP": 416.15136999999993,
+        "LCP": 900.5104699999998,
         "CLS": 0.001390380743253956,
-        "TBT": 24.5,
+        "TBT": 0,
         "Perf": 99
       }
     },
     "www_actiplans_com_pricing_5f9f7ef": {
       "url": "https://www.actiplans.com/pricing/",
       "metrics": {
-        "FCP": 475.21699999999987,
-        "LCP": 1050.393,
+        "FCP": 428.12335999999993,
+        "LCP": 1197.9755,
         "CLS": 0.004003006267488565,
-        "TBT": 8.5,
-        "Perf": 98
+        "TBT": 0,
+        "Perf": 97
       }
     },
     "www_actiplans_com_blog_how_to_manage_medical_absences_in_remote_teams_2f4339d": {
       "url": "https://www.actiplans.com/blog/how-to-manage-medical-absences-in-remote-teams",
       "metrics": {
-        "FCP": 428.42299999999994,
-        "LCP": 1037.895,
-        "CLS": 1.0315614033355516,
-        "TBT": 7,
-        "Perf": 74
+        "FCP": 453.97598000000005,
+        "LCP": 929.4114000000002,
+        "CLS": 0.8017852046802167,
+        "TBT": 0,
+        "Perf": 75
       }
     }
   }
